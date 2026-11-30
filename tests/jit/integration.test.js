@@ -26,7 +26,7 @@ await writeFile(
   "node_modules/@hygular/core/package.json",
   JSON.stringify({
     name: "@hygular/core",
-    version: "1.0.0-beta.1",
+    version: "1.0.0",
     exports: { "./css/source": "./dist/css/hygular.css" },
   }),
 );

@@ -24,7 +24,7 @@ async function framework(
   await mkdir(path.join(root, "dist/css"), { recursive: true });
   await writeFile(
     path.join(root, "package.json"),
-    JSON.stringify({ name: "hygular", version: "1.0.0-beta.1", exports }),
+    JSON.stringify({ name: "hygular", version: "1.0.0", exports }),
   );
   await writeFile(
     path.join(root, "dist/css/hygular.css"),
