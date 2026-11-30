@@ -5,8 +5,8 @@ Compile the Hygular CSS used by your project and rebuild it as source files chan
 ## Install
 
 ```sh
-npm install hygular@beta
-npm install --save-dev @hygular/cli@beta
+npm install @hygular/core@1.0.0
+npm install --save-dev @hygular/cli@1.0.0
 ```
 
 Requires Node.js 20.19.0 or newer. The framework and CLI are separate packages;
