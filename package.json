@@ -1,6 +1,6 @@
 {
   "name": "@hygular/cli",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0",
   "description": "JIT CSS compiler and development watcher for Hygular.",
   "author": "Eyruz Badalzada",
   "license": "MIT",
@@ -35,16 +35,16 @@
     "access": "public"
   },
   "peerDependencies": {
-    "@hygular/core": "^1.0.0-beta.1"
+    "@hygular/core": "^1.0.0"
   },
   "dependencies": {
-    "postcss": "^8.5.14",
+    "@babel/parser": "^7.28.5",
+    "chokidar": "^5.0.0",
     "cssnano": "^7.1.4",
     "glob": "^13.0.6",
-    "chokidar": "^5.0.0",
+    "postcss": "^8.5.14",
     "postcss-selector-parser": "^7.1.0",
-    "postcss-value-parser": "^4.2.0",
-    "@babel/parser": "^7.28.5"
+    "postcss-value-parser": "^4.2.0"
   },
   "scripts": {
     "test": "node --test tests/jit/*.test.js",

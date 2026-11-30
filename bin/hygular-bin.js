@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /*!
- * Hygular v1.0.0-beta.1
+ * Hygular v1.0.0
  * (c) Eyruz Badalzada
  * Released under the MIT License
  * https://hygular.com
